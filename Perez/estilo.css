@@ -24,7 +24,7 @@ body {
     font-family: "Irish Grover", cursive;
     position: relative;
     height: 350px;
-    background-image: url('recursos/fotos/fondo_portada1.jpg');
+    background-color: darkblue;
     border-radius:10px 10px 0 0;
     background-attachment: fixed;
     background-position: center;
@@ -157,7 +157,7 @@ body {
   
   .acordeon-btn {
     width: 100%;
-    background: #1976d2;
+    background: #084e94;
     color: white;
     cursor: pointer;
     padding: 15px;
@@ -171,7 +171,7 @@ body {
   }
   
   .acordeon-btn:hover {
-    background: teal;
+    background: rgb(80, 80, 247);
   }
   
   .acordeon-contenido {

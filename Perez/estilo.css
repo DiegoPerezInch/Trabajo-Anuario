@@ -8,6 +8,12 @@ body {
     color: #333;
   }
   
+  .centrado-formato {
+    width: 800px;
+    height: 500px;
+    
+  }
+
   .contenedor {
     min-width: 500px;
     width: 80%;
@@ -24,7 +30,7 @@ body {
     font-family: "Irish Grover", cursive;
     position: relative;
     height: 350px;
-    background-color: darkblue;
+    background-image: url(recursos/fotos/Fondo.jpg);
     border-radius:10px 10px 0 0;
     background-attachment: fixed;
     background-position: center;
@@ -197,7 +203,7 @@ body {
   /* Contenedor general de las pestañas */
 .trayectoria-tabs {
   margin: 2rem auto;
-  max-width: 800px;
+  max-width: 1200px;
 }
 
 /* Barra de botones */
